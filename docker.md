@@ -14,4 +14,7 @@
 
 
 ## Dev Environment
-* ``
+* Create dedicated network for containers
+  * `docker network create <net_name>`
+* Create two containers with unique hostnames and attach to network
+  * `docker run --hostname <unique_hostname> -it --network=<net_name> <container_image`
