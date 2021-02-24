@@ -1,6 +1,6 @@
 ## Docker Image Creation
 * `apt-get update`
-* `apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common vim git -y`
+* `apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common vim git iptables -y`
 * `curl -sL 'https://getenvoy.io/gpg' | apt-key add -`
 * `apt-key fingerprint 6FF974DB | grep "5270 CEAC"`
 * `add-apt-repository "deb [arch=amd64] https://dl.bintray.com/tetrate/getenvoy-deb $(lsb_release -cs) stable"`
