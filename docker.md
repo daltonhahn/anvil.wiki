@@ -6,6 +6,7 @@
 * `add-apt-repository "deb [arch=amd64] https://dl.bintray.com/tetrate/getenvoy-deb $(lsb_release -cs) stable"`
 * `apt-get update`
 * `apt-get install getenvoy-envoy -y`
+* `cd ~`
 * `git clone https://github.com/daltonhahn/anvil.git`
 * `curl -L -o go1.16.linux-amd64.tar.gz https://golang.org/dl/go1.16.linux-amd64.tar.gz`
 * `tar -C /usr/local -xzf go1.16.linux-amd64.tar.gz`
