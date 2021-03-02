@@ -12,6 +12,10 @@
 * `tar -C /usr/local -xzf go1.16.linux-amd64.tar.gz`
 * `export PATH=$PATH:/usr/local/go/bin`
 * `rm go1.16.linux-amd64.tar.gz`
+#### Docker Image <anvil:init>
+---
+* `apt-get update`
+* `apt-get install netcat`
 
 
 ## Dev Environment
