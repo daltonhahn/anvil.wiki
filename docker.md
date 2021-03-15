@@ -15,7 +15,7 @@
 #### Docker Image <anvil:init>
 ---
 * `apt-get update`
-* `apt-get install netcat`
+* `apt-get install netcat dnsutils`
 
 
 ## Dev Environment
