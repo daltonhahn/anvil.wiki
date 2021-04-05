@@ -16,6 +16,9 @@
 ---
 * `apt-get update`
 * `apt-get install netcat dnsutils`
+* `cd ~/anvil`
+* `export PATH=$PATH:/usr/local/go/bin`
+* `go build -o bin/anvil main.go`
 #### Docker Image <anvil:presec>
 
 
