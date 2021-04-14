@@ -70,7 +70,7 @@ services:
                 port: 3306
 ```
 
-* sample_webapp.go Contents
+* sample_db.go Contents
 ```
 package main
 
