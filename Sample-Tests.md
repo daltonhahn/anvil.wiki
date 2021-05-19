@@ -5,7 +5,7 @@
 services:  
         -   
                 name: webapp
-                port: 443 
+                port: 8888 
 ```
 
 * sample_webapp.go Contents
@@ -27,7 +27,7 @@ import (
 func main() {
     r := mux.NewRouter()
     r.HandleFunc("/", Index)
-    log.Fatal(http.ListenAndServe(":443", r))
+    log.Fatal(http.ListenAndServe(":8888", r))
 }
 
 func Index(w http.ResponseWriter, req *http.Request) {
@@ -39,7 +39,7 @@ func Index(w http.ResponseWriter, req *http.Request) {
 			d := net.Dialer{
 				Timeout: time.Millisecond * time.Duration(10000),
 			}
-			return d.DialContext(ctx, "udp", "127.0.0.1:80")
+			return d.DialContext(ctx, "udp", "127.0.0.1:443")
 		},
 	}
 	ip, _ := r.LookupHost(context.Background(), "db.service")
@@ -47,7 +47,7 @@ func Index(w http.ResponseWriter, req *http.Request) {
 	fmt.Println("Located DB Service at: ", ip[0])
 	fmt.Println("Making request to DB service")
 
-	resp, err := http.Get("http://"+ip[0]+"/service/db")
+	resp, err := http.Get("http://"+ip[0]+"/outbound/webapp/service/db")
 	if err != nil {
 		log.Fatalln("Unable to get response")
 	}
