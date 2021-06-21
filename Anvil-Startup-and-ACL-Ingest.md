@@ -1,1 +1,1 @@
-`{ ./bin/anvil start -s & } && { sleep 5; ./bin/anvil acl config/acls/test.yaml; }`
+`{ ./bin/anvil start -s & } && { sleep 8; ./bin/anvil acl config/acls/test.yaml; }`
